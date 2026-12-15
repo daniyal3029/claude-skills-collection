@@ -1,0 +1,61 @@
+# CORE preset for AGENTS: the best skill for each job, with no two skills doing the same job.
+# Install: python3 install.py --category AGENTS --preset core
+
+# Explain this project (custom)
+explain-agents
+
+# claude-api--skills--anthropic
+
+# mcp-servers--claude-plugins-official--anthropic
+build-mcp-server
+build-mcp-app
+build-mcpb
+
+# langchain-agents--langchain-skills--langchain-ai
+langchain-build-agent
+
+# ai-sdk--ai--vercel
+ai-sdk
+
+# openai-agents-sdk--plugins--openai
+agents-sdk
+
+# google-adk--agents-cli--google
+google-agents-cli-adk-code
+
+# gemini-api--gemini-skills--google-gemini
+gemini-api-dev
+
+# pydantic-ai--skills--pydantic
+building-pydantic-ai-agents
+
+# mastra--skills--mastra-ai
+mastra
+
+# crewai--skills--crewaiinc
+getting-started
+design-agent
+design-task
+
+# microsoft-agent-framework--agent-framework--microsoft
+agent-framework-builder-python
+agent-framework-builder-dotnet
+
+# voice-agents--agent-skills--livekit
+building-livekit-agents
+testing-livekit-agents
+
+# agent-observability--skills--langfuse
+langfuse
+
+# agent-architecture--agent-skills-for-context-engineering--muratcankoylan
+multi-agent-patterns
+memory-systems
+tool-design
+evaluation
+advanced-evaluation
+
+# rag-retrieval--agents--wshobson
+rag-implementation
+hybrid-search-implementation
+embedding-strategies

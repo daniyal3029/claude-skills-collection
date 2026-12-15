@@ -1,0 +1,36 @@
+# CORE preset for BACKEND: the best skill for each job, with no two skills doing the same job.
+# Install: python3 install.py --category BACKEND --preset core
+
+# Explain this project (custom)
+explain-backend
+
+# backend-architecture-api--agents--wshobson
+api-design-principles
+architecture-patterns
+microservices-patterns
+cqrs-implementation
+saga-orchestration
+auth-implementation-patterns
+database-migration
+
+# postgres-best-practices--agent-skills--supabase
+supabase-postgres-best-practices
+
+# stripe-payments--ai--stripe
+stripe-best-practices
+
+# fastapi-official--fastapi--fastapi
+fastapi
+
+# nestjs-official--agent-skills--nestjs
+nestjs
+nestjs-feature
+
+# graphql-schema-server--skills--apollographql
+graphql-schema
+
+# protobuf-grpc--claude-plugins--bufbuild
+protobuf
+
+# redis-caching-data--agent-skills--redis
+redis-core

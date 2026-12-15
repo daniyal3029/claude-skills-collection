@@ -1,0 +1,18 @@
+# 3D-CINEMATIC add-on: install on top of core for 3D or animated showcase sites.
+# Install: .\install.ps1 -Category FRONTEND -Preset 3d-cinematic
+threejs-animation
+threejs-asset-pipeline
+threejs-geometry
+threejs-interaction
+threejs-lighting
+threejs-loaders
+threejs-materials
+threejs-textures
+webgpu-threejs-tsl
+algorithmic-art
+platform-web-ui
+gsap-plugins
+gsap-performance
+gsap-utils
+gestures
+interrupt-ui

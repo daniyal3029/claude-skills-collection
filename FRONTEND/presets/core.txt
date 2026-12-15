@@ -1,0 +1,47 @@
+# CORE: the best skill for each job, with no two skills doing the same job.
+# Install: .\install.ps1 -Category FRONTEND -Preset core
+# One skill per line; '#' starts a comment.
+
+# Design direction: one primary design brain, plus interaction craft and a slop check
+impeccable
+emil-design-eng
+anti-ai-tells
+
+# Design systems and consistency
+awesome-design-md
+design-dna
+shadcn
+
+# Reference image to code
+image-to-code
+
+# Frontend architecture
+vercel-react-best-practices
+vercel-composition-patterns
+feature-sliced-design
+
+# Animation
+animate
+choreograph
+review-animations
+animation-performance
+vercel-react-view-transitions
+gsap-core
+gsap-timeline
+gsap-scrolltrigger
+gsap-react
+
+# Cinematic and 3D
+cinematic-web-experience
+threejs-fundamentals
+threejs-react-three-fiber
+threejs-shaders
+threejs-postprocessing
+threejs-performance
+
+# Verify before shipping
+web-design-guidelines
+web-quality-audit
+accessibility
+playwright-cli
+explain-frontend

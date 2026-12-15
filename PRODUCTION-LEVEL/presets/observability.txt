@@ -1,0 +1,21 @@
+# OBSERVABILITY add-on: OpenTelemetry, error tracking, metrics and load tests.
+# Install: python3 install.py --category PRODUCTION-LEVEL --preset observability
+# Keep only the otel-<language> skill for your stack if you want to save tokens.
+otel-collector
+otel-semantic-conventions
+otel-ottl
+otel-declarative-config
+otel-sdk-versions
+otel-upgrade
+otel-js
+otel-python
+otel-go
+otel-java
+otel-dotnet
+otel-ruby
+sentry-instrument
+sentry-debug-issue
+sentry-setup-releases
+sentry-fix-stack-traces
+k6
+promql

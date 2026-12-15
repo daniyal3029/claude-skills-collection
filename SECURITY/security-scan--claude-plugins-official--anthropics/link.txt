@@ -1,0 +1,2 @@
+Install inside Claude Code (license: internal use with Anthropic products only, not re-hostable):
+  /plugin install claude-security@claude-plugins-official

@@ -1,0 +1,17 @@
+# GOOGLE-WORKSPACE add-on: Gmail, Drive, Calendar, Sheets, Docs via the gws CLI (community project, not an official Google product).
+# Install: python3 install.py --category AUTOMATION --preset google-workspace
+gws-shared
+gws-gmail
+gws-gmail-send
+gws-gmail-read
+gws-gmail-triage
+gws-drive
+gws-drive-upload
+gws-calendar
+gws-calendar-agenda
+gws-calendar-insert
+gws-sheets
+gws-sheets-read
+gws-sheets-append
+gws-docs
+gws-docs-write

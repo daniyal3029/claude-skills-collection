@@ -1,0 +1,32 @@
+# CORE preset for SECURITY: defensive review of your own code, one skill per job.
+# Install: python3 install.py --category SECURITY --preset core
+# Several skills use CLIs (semgrep, codeql); they explain how to install them.
+
+# Explain this project (custom)
+explain-security
+
+# Find vulnerabilities (Trail of Bits)
+semgrep
+codeql
+differential-review
+sharp-edges
+variant-analysis
+fp-check
+supply-chain-risk-auditor
+
+# Secure coding guardrails (CoSAI / OASIS Project CodeGuard)
+codeguard
+
+# Reviews and secrets (Sentry)
+sentry-security-review
+gha-security-review
+secret-serialization
+skill-scanner
+
+# Threat modeling and secure defaults (OpenAI)
+security-threat-model
+security-best-practices
+
+# GitHub security configuration
+secret-scanning
+dependabot

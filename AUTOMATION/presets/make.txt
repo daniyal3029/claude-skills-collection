@@ -1,0 +1,6 @@
+# MAKE add-on: Make.com scenario skills.
+# Install: python3 install.py --category AUTOMATION --preset make
+make-scenario-reference
+make-scenario-explore
+make-scenario-building
+make-scenario-operations

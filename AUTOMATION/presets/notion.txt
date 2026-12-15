@@ -1,0 +1,3 @@
+# NOTION add-on: Notion CLI and API.
+# Install: python3 install.py --category AUTOMATION --preset notion
+notion-cli

@@ -1,0 +1,8 @@
+# FUZZING add-on: fuzz testing and property-based testing (Trail of Bits).
+# Install: python3 install.py --category SECURITY --preset fuzzing
+harness-writing
+libfuzzer
+atheris
+cargo-fuzz
+wycheproof
+property-based-testing

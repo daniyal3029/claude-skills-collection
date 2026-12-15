@@ -1,0 +1,9 @@
+{
+  "type": "git",
+  "repo": "https://github.com/openai/plugins.git",
+  "commit": "b81fd9eb0c96f5cfa06cab4479560bdec4c52592",
+  "skills": {
+    "agents-sdk": "plugins/openai-developers/skills/agents-sdk",
+    "build-chatgpt-app": "plugins/openai-developers/skills/build-chatgpt-app"
+  }
+}

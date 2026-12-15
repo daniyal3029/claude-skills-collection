@@ -1,0 +1,18 @@
+# CORE preset for AUTOMATION: tool-independent automation every project can use.
+# Install: python3 install.py --category AUTOMATION --preset core
+# Platform skills (n8n, Make, Google Workspace, Firecrawl...) are in their own presets; install the ones you use.
+
+# Explain this project (custom)
+explain-automation
+
+# Turn manual work into scripts (GitHub awesome-copilot)
+automate-this
+
+# Office documents: Word, Excel, PowerPoint, PDF (Anthropic, Apache-2.0)
+docx
+xlsx
+pptx
+pdf
+
+# Browser tasks with a real browser (browser-use)
+browser-use

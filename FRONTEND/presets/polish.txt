@@ -1,0 +1,14 @@
+# POLISH add-on: deeper audits and fixes for a finished UI.
+# Install: .\install.ps1 -Category FRONTEND -Preset polish
+core-web-vitals
+performance
+seo
+best-practices
+fix-layout-shift
+break-ui
+mobile-native
+improve-animations
+find-animation-opportunities
+remove-animations
+learn-taste
+pick-ui-library

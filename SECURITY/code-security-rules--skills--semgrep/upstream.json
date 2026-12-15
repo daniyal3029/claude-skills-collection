@@ -1,0 +1,10 @@
+{
+  "type": "git",
+  "repo": "https://github.com/semgrep/skills.git",
+  "commit": "68177b8830f96cd9d10dacbb14dde2566360503d",
+  "skills": {
+    "code-security": "skills/code-security",
+    "llm-security": "skills/llm-security",
+    "semgrep-official": "skills/semgrep"
+  }
+}

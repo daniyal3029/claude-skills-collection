@@ -1,0 +1,16 @@
+# INFRA add-on: containers, Kubernetes, Terraform, CI and incidents.
+# Install: python3 install.py --category PRODUCTION-LEVEL --preset infra
+docker-project-foundations
+docker-build-strategies
+docker-compose-patterns
+docker-destructive-guardrails
+kubernetes-skill
+terraform-style-guide
+terraform-test
+refactor-module
+diagnose-ci-gate
+github-actions-efficiency
+incident-postmortem
+incident-runbook-templates
+slo-implementation
+deprecation-and-migration

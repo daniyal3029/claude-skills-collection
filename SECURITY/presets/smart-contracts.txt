@@ -1,0 +1,5 @@
+# SMART-CONTRACTS add-on: blockchain and token audits (Trail of Bits).
+# Install: python3 install.py --category SECURITY --preset smart-contracts
+secure-workflow-guide
+token-integration-analyzer
+entry-point-analyzer

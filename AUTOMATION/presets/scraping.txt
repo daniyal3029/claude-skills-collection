@@ -1,0 +1,11 @@
+# SCRAPING add-on: Firecrawl (web search, scrape, crawl) and Apify platform scrapers. Needs API keys.
+# Install: python3 install.py --category AUTOMATION --preset scraping
+firecrawl
+firecrawl-search
+firecrawl-scrape
+firecrawl-map
+firecrawl-crawl
+firecrawl-agent
+firecrawl-monitor
+firecrawl-download
+apify-ultimate-scraper

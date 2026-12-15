@@ -1,0 +1,36 @@
+# CORE preset for ML-DL: the best skill for each job, with no two skills doing the same job.
+# Install: python3 install.py --category ML-DL --preset core
+
+# Explain this project (custom)
+explain-ml-project
+
+# ml-training-hub--skills--huggingface
+hf-cli
+hf-mem
+huggingface-datasets
+huggingface-papers
+trl-training
+
+# ai-research-engineering--ai-research-skills--orchestra-research
+ml-training-recipes
+peft-fine-tuning
+huggingface-accelerate
+evaluating-llms-harness
+
+# ml-data-science-research--scientific-agent-skills--k-dense-ai
+scikit-learn
+pytorch-lightning
+transformers
+exploratory-data-analysis
+paper-lookup
+literature-review
+
+# experiment-tracking--skills--wandb
+wandb-primary
+
+# hyperparameter-tuning--optim-agent--optim-agent
+optim-agent
+
+# Training reliability (custom)
+training-checkpointing
+hyperparameter-tuning

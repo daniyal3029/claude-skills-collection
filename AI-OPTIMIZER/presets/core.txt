@@ -1,0 +1,37 @@
+# CORE preset for AI-OPTIMIZER: the best skill for each job, with no two skills doing the same job.
+# Install: python3 install.py --category AI-OPTIMIZER --preset core
+
+# Explain this project (custom)
+explain-ai-setup
+
+# workflows--superpowers--obra
+brainstorming
+writing-plans
+subagent-driven-development
+dispatching-parallel-agents
+verification-before-completion
+using-git-worktrees
+
+# skill-authoring--skills--anthropics
+skill-creator
+
+# grilling-handoff--skills--mattpocock
+grilling
+grill-me
+handoff
+
+# token-saving--caveman--juliusbrussee
+caveman
+
+# critical-review-context--agent-skills--addyosmani
+doubt-driven-development
+context-engineering
+
+# context-engineering--agent-skills-for-context-engineering--muratcankoylan
+long-horizon-prompting
+
+# claude-code-tuning--claude-plugins-official--anthropics
+claude-md-improver
+session-report
+hook-development
+claude-automation-recommender
