@@ -46,6 +46,25 @@ def read_preset(cat: Path, name: str) -> list[str]:
             if ln.split("#", 1)[0].strip()]
 
 
+def set_skill_name(skill_dir: Path, name: str) -> None:
+    """Make the frontmatter name match the installed folder (some skills are renamed here to avoid clashes)."""
+    f = skill_dir / "SKILL.md"
+    text = f.read_text(encoding="utf-8")
+    if not text.startswith("---"):
+        return
+    end = text.find("\n---", 3)
+    if end == -1:
+        return
+    head, rest = text[:end], text[end:]
+    lines = head.split("\n")
+    for i, ln in enumerate(lines):
+        if ln.startswith("name:"):
+            if ln.split(":", 1)[1].strip().strip("'\"") != name:
+                lines[i] = f"name: {name}"
+                f.write_text("\n".join(lines) + rest, encoding="utf-8")
+            return
+
+
 def fetch_upstream(pack: Path, tmp: Path) -> dict[str, Path]:
     """Download a non-redistributable pack from its original source. Returns {skill_name: folder}."""
     spec = json.loads((pack / "upstream.json").read_text(encoding="utf-8"))
@@ -180,6 +199,7 @@ def main() -> int:
                     if dest.exists():
                         shutil.rmtree(dest)
                     shutil.copytree(src, dest, ignore=shutil.ignore_patterns(".git", ".github", "evals", "node_modules"))
+                    set_skill_name(dest, name)
                     print(f"[ok]     {name}  <- {c.name}/{p.name}")
                     installed += 1
     missing = sorted(wanted_all - found)
