@@ -9,6 +9,8 @@
 /FRONTEND/react-architecture--agent-skills--vercel/skills/
 /FRONTEND/video-animation--skills--remotion/skills/
 /SECURITY/code-security-rules--skills--semgrep/skills/
+# too large / paths too long for Windows; fetched at install time
+/PRODUCTION-LEVEL/opentelemetry--opentelemetry-agent-skills--ollygarden/skills/otel-telemetry-emissions/
 
 __pycache__/
 *.pyc

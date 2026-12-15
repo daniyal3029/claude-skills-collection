@@ -113,7 +113,7 @@ Trail of Bits packs are CC-BY-SA-4.0: changes to those files must stay under CC-
 | `PRODUCTION-LEVEL/error-tracking--plugin-claude--getsentry` | https://github.com/getsentry/plugin-claude | MIT | re-hosted |
 | `PRODUCTION-LEVEL/kubernetes--kubernetes-skill--lukasniessen` | https://github.com/LukasNiessen/kubernetes-skill | MIT | re-hosted |
 | `PRODUCTION-LEVEL/observability-load-testing--skills--grafana` | https://github.com/grafana/skills | Apache-2.0 | re-hosted |
-| `PRODUCTION-LEVEL/opentelemetry--opentelemetry-agent-skills--ollygarden` | https://github.com/ollygarden/opentelemetry-agent-skills | Apache-2.0 | re-hosted |
+| `PRODUCTION-LEVEL/opentelemetry--opentelemetry-agent-skills--ollygarden` | https://github.com/ollygarden/opentelemetry-agent-skills | Apache-2.0 | re-hosted (`otel-telemetry-emissions` downloaded at install time, for size) |
 | `PRODUCTION-LEVEL/production-engineering--agent-skills--addyosmani` | https://github.com/addyosmani/agent-skills | MIT | re-hosted |
 | `PRODUCTION-LEVEL/sre-reliability--agents--wshobson` | https://github.com/wshobson/agents | MIT | re-hosted |
 | `PRODUCTION-LEVEL/terraform-iac--agent-skills--hashicorp` | https://github.com/hashicorp/agent-skills | MPL-2.0 | re-hosted |

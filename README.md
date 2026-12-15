@@ -12,7 +12,7 @@ python3 ../claude-skills-collection/install.py --category FRONTEND --preset core
 
 That copies the frontend core skills into `your-project/.claude/skills/`. Start a new Claude Code session and they are active. Leave out `--project` to install for every project (`~/.claude/skills/`).
 
-On Windows, use `py -3` instead of `python3`, or run `.\install.ps1` with the same arguments.
+On Windows, use `py -3` instead of `python3`, or run `.\install.ps1` with the same arguments. Some upstream files have long paths: if git says `Filename too long`, clone with `git clone -c core.longpaths=true …` or into a short folder such as `C:\src`.
 
 ```bash
 python3 install.py --list                                          # every category, preset and pack

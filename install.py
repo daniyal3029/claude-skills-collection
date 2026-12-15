@@ -99,11 +99,12 @@ def main() -> int:
             presets = sorted(p.stem for p in (c / "presets").glob("*.txt")) if (c / "presets").exists() else []
             print(f"{c.name}  presets: {', '.join(presets) or '-'}")
             for p in packs(c):
-                kind = "plugin" if (p / "plugin").exists() else "link" if (p / "link.txt").exists() \
-                    else "upstream" if (p / "upstream.json").exists() and not (p / "skills").exists() \
-                    else "skills"
-                n = len(list((p / "skills").glob("*/SKILL.md"))) if (p / "skills").exists() else \
-                    len(json.loads((p / "upstream.json").read_text(encoding="utf-8"))["skills"]) if kind == "upstream" else 0
+                local = {s.parent.name for s in (p / "skills").glob("*/SKILL.md")} if (p / "skills").exists() else set()
+                up = set(json.loads((p / "upstream.json").read_text(encoding="utf-8"))["skills"]) \
+                    if (p / "upstream.json").exists() else set()
+                kind = "plugin" if (p / "plugin").exists() else "link" if (p / "link.txt").exists() and not local \
+                    else "upstream" if up and not local else "skills+upstream" if up - local else "skills"
+                n = len(local | up)
                 print(f"    {p.name}  [{kind}{', ' + str(n) + ' skills' if n else ''}]")
         return 0
 
@@ -143,19 +144,23 @@ def main() -> int:
                         print(f"[plugin] {c.name}/{p.name}: install it inside Claude Code; see its SOURCE.md")
                     continue
                 # names this pack provides
+                # local copies first; upstream.json lists skills fetched from the source at install time
+                available: dict[str, Path | None] = {}
                 if (p / "skills").exists():
                     available = {s.name: s for s in (p / "skills").iterdir() if (s / "SKILL.md").exists()}
-                elif (p / "upstream.json").exists():
-                    names = json.loads((p / "upstream.json").read_text(encoding="utf-8"))["skills"].keys()
-                    available = {n: None for n in names}
-                else:
+                if (p / "upstream.json").exists():
+                    for n in json.loads((p / "upstream.json").read_text(encoding="utf-8"))["skills"]:
+                        available.setdefault(n, None)
+                if not available:
                     continue
                 todo = [n for n in available if not filtering or n in wanted]
                 if not todo:
                     continue
-                if any(v is None for v in available.values()) and not a.dry_run:
+                if any(available.get(n) is None for n in todo) and not a.dry_run:
                     try:
-                        available.update(fetch_upstream(p, tmp))
+                        for n, path in fetch_upstream(p, tmp).items():
+                            if available.get(n) is None:
+                                available[n] = path
                     except Exception as e:  # network or git failure
                         print(f"  [warn] could not fetch {p.name} from upstream: {e}")
                 for name in todo:
@@ -174,7 +179,7 @@ def main() -> int:
                         continue
                     if dest.exists():
                         shutil.rmtree(dest)
-                    shutil.copytree(src, dest, ignore=shutil.ignore_patterns(".git"))
+                    shutil.copytree(src, dest, ignore=shutil.ignore_patterns(".git", ".github", "evals", "node_modules"))
                     print(f"[ok]     {name}  <- {c.name}/{p.name}")
                     installed += 1
     missing = sorted(wanted_all - found)
