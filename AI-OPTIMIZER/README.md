@@ -10,11 +10,19 @@ Run from the root of this repo. `--project` installs into the current project's 
 
 ```bash
 python3 install.py --category AI-OPTIMIZER --preset core --project   # recommended: one best skill per job, no overlaps (19 skills)
+python3 install.py --category AI-OPTIMIZER --preset core --project --lean   # same skills, but only 5 load automatically; the rest run with /name
 python3 install.py --category AI-OPTIMIZER --pack <pack-folder> --project   # one whole pack
 python3 install.py --category AI-OPTIMIZER --skill <skill-name> --project   # one skill
 ```
 
 Don't install the whole category. Every installed skill's description is loaded into every session, so extra skills cost tokens and can trigger on the wrong task. [OVERLAPS.md](OVERLAPS.md) explains which skill wins each job and why. Skills in **bold** below are in the core preset.
+
+## Presets
+
+| Preset | Skills |
+|---|---|
+| `auto (always-on in --lean)` | `explain-ai-setup`, `brainstorming`, `writing-plans`, `dispatching-parallel-agents`, `verification-before-completion` |
+| `core` | `explain-ai-setup`, `brainstorming`, `writing-plans`, `subagent-driven-development`, `dispatching-parallel-agents`, `verification-before-completion`, `using-git-worktrees`, `skill-creator`, `grilling`, `grill-me`, `handoff`, `caveman`, `doubt-driven-development`, `context-engineering`, `long-horizon-prompting`, `claude-md-improver`, `session-report`, `hook-development`, `claude-automation-recommender` |
 
 ## Packs
 

@@ -10,11 +10,19 @@ Run from the root of this repo. `--project` installs into the current project's 
 
 ```bash
 python3 install.py --category BACKEND --preset core --project   # recommended: one best skill per job, no overlaps (16 skills)
+python3 install.py --category BACKEND --preset core --project --lean   # same skills, but only 3 load automatically; the rest run with /name
 python3 install.py --category BACKEND --pack <pack-folder> --project   # one whole pack
 python3 install.py --category BACKEND --skill <skill-name> --project   # one skill
 ```
 
 Don't install the whole category. Every installed skill's description is loaded into every session, so extra skills cost tokens and can trigger on the wrong task. [OVERLAPS.md](OVERLAPS.md) explains which skill wins each job and why. Skills in **bold** below are in the core preset.
+
+## Presets
+
+| Preset | Skills |
+|---|---|
+| `auto (always-on in --lean)` | `explain-backend`, `api-design-principles`, `architecture-patterns` |
+| `core` | `explain-backend`, `api-design-principles`, `architecture-patterns`, `microservices-patterns`, `cqrs-implementation`, `saga-orchestration`, `auth-implementation-patterns`, `database-migration`, `supabase-postgres-best-practices`, `stripe-best-practices`, `fastapi`, `nestjs`, `nestjs-feature`, `graphql-schema`, `protobuf`, `redis-core` |
 
 ## Packs
 

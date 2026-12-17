@@ -29,7 +29,22 @@ $d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } el
 ```
 
 > [!TIP]
-> That's **~17.9k tokens** of skill descriptions loaded into every session. If you only work in two or three areas, use the per-category commands below instead.
+> Standard mode puts **~17.9k tokens** of skill descriptions in every session. **Lean mode** (below) keeps all 150 skills but only the 26 key ones load automatically: **~2.4k tokens**.
+
+### 🪶 Lean mode: same skills, ~85% fewer tokens
+
+Only 26 key skills (the explain-project skills, planning, debugging, security review, checkpointing…) load automatically. The other 124 are **manual**: their description never enters the context, and they run when you type `/name` (for example `/gsap-react` or `/grill-me`).
+
+**macOS · Linux · Git Bash**
+```bash
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --all --preset core --project --lean
+```
+**Windows PowerShell**
+```powershell
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --all --preset core --project --lean
+```
+
+Add `--lean` to **any** command on this page. Use `--manual` instead to make every skill manual (zero skill tokens until you call one). Each category's always-on list is in `presets/auto.txt`.
 
 <details>
 <summary><b>More: core + every add-on preset, or literally every skill</b></summary>
@@ -1015,6 +1030,8 @@ flowchart LR
 ```
 
 - **Presets, not piles.** Claude reads the name and description of *every* installed skill in *every* session. Ten skills that all do "code review" waste tokens and fight over the same request. Each core preset has exactly one winner per job; the reasoning is in each category's `OVERLAPS.md`.
+- **Lean mode.** `--lean` adds `disable-model-invocation: true` to every skill except the few in `presets/auto.txt`. Claude Code then leaves those descriptions out of the context entirely and runs the skill only when you type `/name`. Trade-off: Claude won't pick a manual skill by itself, and skills that call other skills may need you to call the second one.
+- **Claude Code's own cap.** Claude Code limits the skill list to about 1% of the context window and drops the descriptions of rarely used skills when it overflows; `/context` shows the real cost. Lean mode keeps you under the cap so the important skills keep their descriptions.
 - **Project or global.** `--project` installs into the current folder's `.claude/skills/` (commit it to share with your team). Leave it out to install into `~/.claude/skills/` for all projects.
 - **Never overwrites.** Skills you already have are skipped. Add `--force` to update them to the latest version.
 - **Pinned and traceable.** Every pack's `SOURCE.md` records the original repo, the exact commit, the licence and any change made here.
@@ -1043,6 +1060,8 @@ python3 install.py --category BACKEND --category SECURITY --preset core   # seve
 python3 install.py --skill training-checkpointing --skill caveman          # single skills, any category
 python3 install.py --all --preset core --dry-run                           # preview, copy nothing
 python3 install.py --all --preset core --force                             # update installed skills
+python3 install.py --all --preset core --lean --force                      # switch installed skills to lean mode
+python3 install.py --category FRONTEND --preset core --manual              # every skill manual (/name only)
 python3 install.py --category AGENTS --preset core --target ~/my-agent/skills  # any other skills folder
 ```
 
@@ -1083,6 +1102,11 @@ Skills are plain `SKILL.md` folders. Any agent that supports Agent Skills can us
 <details><summary><b>Should I commit <code>.claude/skills</code>?</b></summary>
 
 Yes, if your team should get the same skills. Note that a few skills (Vercel, Remotion, Angular, Figma, better-auth, Semgrep, OpenAI Agents SDK) are downloaded from their authors because their licences don't allow redistribution, so check those terms before committing them to a public repo.
+</details>
+
+<details><summary><b>Do skills eat tokens on every message?</b></summary>
+
+Only their name and short description do, not the full skill, and Claude Code caches them so repeats are cheap. The full `SKILL.md` loads only when a skill is used. To cut even that, install with `--lean` (only key skills listed) or `--manual` (none listed until you type `/name`), and check the real cost with `/context`.
 </details>
 
 <details><summary><b>How do I update?</b></summary>

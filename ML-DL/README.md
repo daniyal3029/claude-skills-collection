@@ -10,11 +10,19 @@ Run from the root of this repo. `--project` installs into the current project's 
 
 ```bash
 python3 install.py --category ML-DL --preset core --project   # recommended: one best skill per job, no overlaps (20 skills)
+python3 install.py --category ML-DL --preset core --project --lean   # same skills, but only 4 load automatically; the rest run with /name
 python3 install.py --category ML-DL --pack <pack-folder> --project   # one whole pack
 python3 install.py --category ML-DL --skill <skill-name> --project   # one skill
 ```
 
 Don't install the whole category. Every installed skill's description is loaded into every session, so extra skills cost tokens and can trigger on the wrong task. [OVERLAPS.md](OVERLAPS.md) explains which skill wins each job and why. Skills in **bold** below are in the core preset.
+
+## Presets
+
+| Preset | Skills |
+|---|---|
+| `auto (always-on in --lean)` | `explain-ml-project`, `ml-training-recipes`, `training-checkpointing`, `hyperparameter-tuning` |
+| `core` | `explain-ml-project`, `hf-cli`, `hf-mem`, `huggingface-datasets`, `huggingface-papers`, `trl-training`, `ml-training-recipes`, `peft-fine-tuning`, `huggingface-accelerate`, `evaluating-llms-harness`, `scikit-learn`, `pytorch-lightning`, `transformers`, `exploratory-data-analysis`, `paper-lookup`, `literature-review`, `wandb-primary`, `optim-agent`, `training-checkpointing`, `hyperparameter-tuning` |
 
 ## Packs
 

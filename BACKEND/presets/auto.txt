@@ -1,0 +1,4 @@
+# LEAN MODE: these skills stay automatic with --lean; every other installed skill becomes manual (/name) and costs no context.
+explain-backend
+api-design-principles
+architecture-patterns

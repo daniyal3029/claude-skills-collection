@@ -10,11 +10,19 @@ Run from the root of this repo. `--project` installs into the current project's 
 
 ```bash
 python3 install.py --category AGENTS --preset core --project   # recommended: one best skill per job, no overlaps (27 skills)
+python3 install.py --category AGENTS --preset core --project --lean   # same skills, but only 3 load automatically; the rest run with /name
 python3 install.py --category AGENTS --pack <pack-folder> --project   # one whole pack
 python3 install.py --category AGENTS --skill <skill-name> --project   # one skill
 ```
 
 Don't install the whole category. Every installed skill's description is loaded into every session, so extra skills cost tokens and can trigger on the wrong task. [OVERLAPS.md](OVERLAPS.md) explains which skill wins each job and why. Skills in **bold** below are in the core preset.
+
+## Presets
+
+| Preset | Skills |
+|---|---|
+| `auto (always-on in --lean)` | `explain-agents`, `multi-agent-patterns`, `build-mcp-server` |
+| `core` | `explain-agents`, `build-mcp-server`, `build-mcp-app`, `build-mcpb`, `langchain-build-agent`, `ai-sdk`, `agents-sdk`, `google-agents-cli-adk-code`, `gemini-api-dev`, `building-pydantic-ai-agents`, `mastra`, `getting-started`, `design-agent`, `design-task`, `agent-framework-builder-python`, `agent-framework-builder-dotnet`, `building-livekit-agents`, `testing-livekit-agents`, `langfuse`, `multi-agent-patterns`, `memory-systems`, `tool-design`, `evaluation`, `advanced-evaluation`, `rag-implementation`, `hybrid-search-implementation`, `embedding-strategies` |
 
 ## Packs
 

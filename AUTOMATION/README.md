@@ -15,6 +15,7 @@ python3 install.py --category AUTOMATION --preset make --project   # add-on (4 s
 python3 install.py --category AUTOMATION --preset n8n --project   # add-on (15 skills)
 python3 install.py --category AUTOMATION --preset notion --project   # add-on (1 skills)
 python3 install.py --category AUTOMATION --preset scraping --project   # add-on (9 skills)
+python3 install.py --category AUTOMATION --preset core --project --lean   # same skills, but only 2 load automatically; the rest run with /name
 python3 install.py --category AUTOMATION --pack <pack-folder> --project   # one whole pack
 python3 install.py --category AUTOMATION --skill <skill-name> --project   # one skill
 ```
@@ -25,6 +26,7 @@ Don't install the whole category. Every installed skill's description is loaded 
 
 | Preset | Skills |
 |---|---|
+| `auto (always-on in --lean)` | `explain-automation`, `automate-this` |
 | `core` | `explain-automation`, `automate-this`, `docx`, `xlsx`, `pptx`, `pdf`, `browser-use` |
 | `google-workspace` | `gws-shared`, `gws-gmail`, `gws-gmail-send`, `gws-gmail-read`, `gws-gmail-triage`, `gws-drive`, `gws-drive-upload`, `gws-calendar`, `gws-calendar-agenda`, `gws-calendar-insert`, `gws-sheets`, `gws-sheets-read`, `gws-sheets-append`, `gws-docs`, `gws-docs-write` |
 | `make` | `make-scenario-reference`, `make-scenario-explore`, `make-scenario-building`, `make-scenario-operations` |

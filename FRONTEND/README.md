@@ -8,6 +8,7 @@ Skills for UI design, consistent design systems, animation, 3D, frontend archite
 
 ```bash
 python3 install.py --category FRONTEND --preset core --project            # 30 best skills, no overlaps (recommended)
+python3 install.py --category FRONTEND --preset core --project --lean     # same, but only 3 load automatically; the rest run with /name
 python3 install.py --category FRONTEND --preset 3d-cinematic --project    # + deeper 3D and motion
 python3 install.py --category FRONTEND --preset polish --project          # + deeper audits and fixes
 python3 install.py --category FRONTEND --pack nextjs--next.js--vercel --project   # per framework or tool

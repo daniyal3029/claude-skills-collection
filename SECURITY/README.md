@@ -12,6 +12,7 @@ Run from the root of this repo. `--project` installs into the current project's 
 python3 install.py --category SECURITY --preset core --project   # recommended: one best skill per job, no overlaps (17 skills)
 python3 install.py --category SECURITY --preset fuzzing --project   # add-on (6 skills)
 python3 install.py --category SECURITY --preset smart-contracts --project   # add-on (3 skills)
+python3 install.py --category SECURITY --preset core --project --lean   # same skills, but only 3 load automatically; the rest run with /name
 python3 install.py --category SECURITY --pack <pack-folder> --project   # one whole pack
 python3 install.py --category SECURITY --skill <skill-name> --project   # one skill
 ```
@@ -22,6 +23,7 @@ Don't install the whole category. Every installed skill's description is loaded 
 
 | Preset | Skills |
 |---|---|
+| `auto (always-on in --lean)` | `explain-security`, `sentry-security-review`, `codeguard` |
 | `core` | `explain-security`, `semgrep`, `codeql`, `differential-review`, `sharp-edges`, `variant-analysis`, `fp-check`, `supply-chain-risk-auditor`, `codeguard`, `sentry-security-review`, `gha-security-review`, `secret-serialization`, `skill-scanner`, `security-threat-model`, `security-best-practices`, `secret-scanning`, `dependabot` |
 | `fuzzing` | `harness-writing`, `libfuzzer`, `atheris`, `cargo-fuzz`, `wycheproof`, `property-based-testing` |
 | `smart-contracts` | `secure-workflow-guide`, `token-integration-analyzer`, `entry-point-analyzer` |
