@@ -21,11 +21,11 @@ Open a terminal **in your project folder** and paste one line. It downloads the 
 
 **macOS · Linux · Git Bash**
 ```bash
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --all --preset core --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --all --preset core --project
 ```
 **Windows PowerShell**
 ```powershell
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --all --preset core --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --all --preset core --project
 ```
 
 > [!TIP]
@@ -38,22 +38,22 @@ Core presets plus all add-ons (3D, polish, n8n, Make, scraping, Google Workspace
 
 **macOS · Linux · Git Bash**
 ```bash
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --all --preset core --preset 3d-cinematic --preset polish --preset n8n --preset make --preset scraping --preset google-workspace --preset notion --preset fuzzing --preset smart-contracts --preset infra --preset observability --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --all --preset core --preset 3d-cinematic --preset polish --preset n8n --preset make --preset scraping --preset google-workspace --preset notion --preset fuzzing --preset smart-contracts --preset infra --preset observability --project
 ```
 **Windows PowerShell**
 ```powershell
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --all --preset core --preset 3d-cinematic --preset polish --preset n8n --preset make --preset scraping --preset google-workspace --preset notion --preset fuzzing --preset smart-contracts --preset infra --preset observability --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --all --preset core --preset 3d-cinematic --preset polish --preset n8n --preset make --preset scraping --preset google-workspace --preset notion --preset fuzzing --preset smart-contracts --preset infra --preset observability --project
 ```
 
 Every single skill (636). Not recommended: many skills overlap and the descriptions alone cost ~78k tokens per session.
 
 **macOS · Linux · Git Bash**
 ```bash
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --all --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --all --project
 ```
 **Windows PowerShell**
 ```powershell
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --all --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --all --project
 ```
 
 </details>
@@ -106,11 +106,11 @@ For anyone building UI: landing pages, dashboards, design systems, motion, 3D an
 
 **macOS · Linux · Git Bash**
 ```bash
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --preset core --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --preset core --project
 ```
 **Windows PowerShell**
 ```powershell
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --preset core --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --preset core --project
 ```
 
 #### Add-on: `3d-cinematic` (16 skills, ~1.4k tokens)
@@ -119,11 +119,11 @@ Deeper 3D and motion: Three.js materials, lighting, textures, loaders and asset 
 
 **macOS · Linux · Git Bash**
 ```bash
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --preset 3d-cinematic --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --preset 3d-cinematic --project
 ```
 **Windows PowerShell**
 ```powershell
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --preset 3d-cinematic --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --preset 3d-cinematic --project
 ```
 
 #### Add-on: `polish` (12 skills, ~1.3k tokens)
@@ -132,11 +132,11 @@ Deeper audits and fixes: Core Web Vitals, SEO, layout-shift fixes, stress-testin
 
 **macOS · Linux · Git Bash**
 ```bash
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --preset polish --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --preset polish --project
 ```
 **Windows PowerShell**
 ```powershell
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --preset polish --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --preset polish --project
 ```
 
 <details>
@@ -182,77 +182,77 @@ $d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } el
 
 **macOS · Linux · Git Bash**
 ```bash
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack 3d-threejs--threejs-skills--cloudai-x --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack 3d-webgpu-tsl--webgpu-claude-skill--dgreenheck --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack animation-craft--skills--emilkowalski --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack animation-gsap--gsap-skills--greensock --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack anti-ai-tells--custom--this-collection --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack art-direction--impeccable--pbakaus --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack artifacts-and-themes--skills--anthropic --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack browser-debugging--chrome-devtools-mcp--chromedevtools --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack browser-testing--playwright-cli--microsoft --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack cinematic-art-direction--designskill-open--webiscorp --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack cinematic-scroll--cinematic-scroll-skill--mustbesimo --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack cinematic-web--cinematic-web-experience--claudskills --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack component-workshop--storybook--storybookjs --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack components-shadcn--ui--shadcn --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack design-audit--web-design-guidelines--vercel --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack design-dna--design-dna--zanwei --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack design-intelligence--ui-ux-pro-max--nextlevelbuilder --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack design-systems--awesome-design-md--voltagent --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack design-taste--taste-skill--leonxlnx --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack figma-to-code--mcp-server-guide--figma --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack framework-angular--skills--angular --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack framework-svelte--ai-tools--sveltejs --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack framework-vue--skills--vuejs-ai --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack frontend-architecture--feature-sliced-design--feature-sliced --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack frontend-design--official--anthropic --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack generative-art--algorithmic-art--anthropic --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack html-prototypes--huashu-design--alchaincyf --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack image-to-code--imagegen-skills--leonxlnx --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack image-to-code-pixel--agent-skills--simota --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack motion-design--motion-design-skill--lottiefiles --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack nextjs--next.js--vercel --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack react-architecture--agent-skills--vercel --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack video-animation--skills--remotion --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack web-quality--web-quality-skills--addyosmani --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack 3d-threejs--threejs-skills--cloudai-x --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack 3d-webgpu-tsl--webgpu-claude-skill--dgreenheck --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack animation-craft--skills--emilkowalski --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack animation-gsap--gsap-skills--greensock --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack anti-ai-tells--custom--this-collection --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack art-direction--impeccable--pbakaus --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack artifacts-and-themes--skills--anthropic --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack browser-debugging--chrome-devtools-mcp--chromedevtools --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack browser-testing--playwright-cli--microsoft --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack cinematic-art-direction--designskill-open--webiscorp --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack cinematic-scroll--cinematic-scroll-skill--mustbesimo --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack cinematic-web--cinematic-web-experience--claudskills --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack component-workshop--storybook--storybookjs --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack components-shadcn--ui--shadcn --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack design-audit--web-design-guidelines--vercel --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack design-dna--design-dna--zanwei --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack design-intelligence--ui-ux-pro-max--nextlevelbuilder --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack design-systems--awesome-design-md--voltagent --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack design-taste--taste-skill--leonxlnx --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack figma-to-code--mcp-server-guide--figma --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack framework-angular--skills--angular --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack framework-svelte--ai-tools--sveltejs --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack framework-vue--skills--vuejs-ai --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack frontend-architecture--feature-sliced-design--feature-sliced --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack frontend-design--official--anthropic --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack generative-art--algorithmic-art--anthropic --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack html-prototypes--huashu-design--alchaincyf --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack image-to-code--imagegen-skills--leonxlnx --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack image-to-code-pixel--agent-skills--simota --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack motion-design--motion-design-skill--lottiefiles --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack nextjs--next.js--vercel --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack react-architecture--agent-skills--vercel --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack video-animation--skills--remotion --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category FRONTEND --pack web-quality--web-quality-skills--addyosmani --project
 ```
 **Windows PowerShell**
 ```powershell
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack 3d-threejs--threejs-skills--cloudai-x --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack 3d-webgpu-tsl--webgpu-claude-skill--dgreenheck --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack animation-craft--skills--emilkowalski --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack animation-gsap--gsap-skills--greensock --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack anti-ai-tells--custom--this-collection --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack art-direction--impeccable--pbakaus --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack artifacts-and-themes--skills--anthropic --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack browser-debugging--chrome-devtools-mcp--chromedevtools --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack browser-testing--playwright-cli--microsoft --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack cinematic-art-direction--designskill-open--webiscorp --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack cinematic-scroll--cinematic-scroll-skill--mustbesimo --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack cinematic-web--cinematic-web-experience--claudskills --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack component-workshop--storybook--storybookjs --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack components-shadcn--ui--shadcn --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack design-audit--web-design-guidelines--vercel --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack design-dna--design-dna--zanwei --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack design-intelligence--ui-ux-pro-max--nextlevelbuilder --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack design-systems--awesome-design-md--voltagent --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack design-taste--taste-skill--leonxlnx --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack figma-to-code--mcp-server-guide--figma --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack framework-angular--skills--angular --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack framework-svelte--ai-tools--sveltejs --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack framework-vue--skills--vuejs-ai --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack frontend-architecture--feature-sliced-design--feature-sliced --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack frontend-design--official--anthropic --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack generative-art--algorithmic-art--anthropic --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack html-prototypes--huashu-design--alchaincyf --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack image-to-code--imagegen-skills--leonxlnx --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack image-to-code-pixel--agent-skills--simota --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack motion-design--motion-design-skill--lottiefiles --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack nextjs--next.js--vercel --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack react-architecture--agent-skills--vercel --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack video-animation--skills--remotion --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack web-quality--web-quality-skills--addyosmani --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack 3d-threejs--threejs-skills--cloudai-x --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack 3d-webgpu-tsl--webgpu-claude-skill--dgreenheck --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack animation-craft--skills--emilkowalski --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack animation-gsap--gsap-skills--greensock --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack anti-ai-tells--custom--this-collection --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack art-direction--impeccable--pbakaus --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack artifacts-and-themes--skills--anthropic --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack browser-debugging--chrome-devtools-mcp--chromedevtools --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack browser-testing--playwright-cli--microsoft --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack cinematic-art-direction--designskill-open--webiscorp --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack cinematic-scroll--cinematic-scroll-skill--mustbesimo --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack cinematic-web--cinematic-web-experience--claudskills --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack component-workshop--storybook--storybookjs --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack components-shadcn--ui--shadcn --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack design-audit--web-design-guidelines--vercel --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack design-dna--design-dna--zanwei --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack design-intelligence--ui-ux-pro-max--nextlevelbuilder --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack design-systems--awesome-design-md--voltagent --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack design-taste--taste-skill--leonxlnx --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack figma-to-code--mcp-server-guide--figma --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack framework-angular--skills--angular --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack framework-svelte--ai-tools--sveltejs --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack framework-vue--skills--vuejs-ai --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack frontend-architecture--feature-sliced-design--feature-sliced --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack frontend-design--official--anthropic --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack generative-art--algorithmic-art--anthropic --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack html-prototypes--huashu-design--alchaincyf --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack image-to-code--imagegen-skills--leonxlnx --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack image-to-code-pixel--agent-skills--simota --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack motion-design--motion-design-skill--lottiefiles --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack nextjs--next.js--vercel --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack react-architecture--agent-skills--vercel --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack video-animation--skills--remotion --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category FRONTEND --pack web-quality--web-quality-skills--addyosmani --project
 ```
 
 `creative-direction--genjutsu--athevon` is a Claude Code plugin: see its [SOURCE.md](FRONTEND/creative-direction--genjutsu--athevon/SOURCE.md) for the `/plugin` command.
@@ -288,11 +288,11 @@ For server-side work: choosing an architecture, designing clean endpoints, model
 
 **macOS · Linux · Git Bash**
 ```bash
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --preset core --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --preset core --project
 ```
 **Windows PowerShell**
 ```powershell
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --preset core --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --preset core --project
 ```
 
 <details>
@@ -319,41 +319,41 @@ $d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } el
 
 **macOS · Linux · Git Bash**
 ```bash
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --pack backend-architecture-api--agents--wshobson --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --pack better-auth--skills--better-auth --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --pack django-backend--django-ai-plugins--vintasoftware --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --pack durable-workflows-temporal--agent-skills--temporalio --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --pack fastapi-official--fastapi--fastapi --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --pack go-backend--cc-skills-golang--samber --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --pack graphql-schema-server--skills--apollographql --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --pack mongodb-data-modeling--agent-skills--mongodb --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --pack mysql-best-practices--database-skills--planetscale --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --pack nestjs-official--agent-skills--nestjs --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --pack openapi-design-assessment--agent-skills--wso2 --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --pack postgres-best-practices--agent-skills--supabase --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --pack prisma-orm--skills--prisma --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --pack protobuf-grpc--claude-plugins--bufbuild --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --pack redis-caching-data--agent-skills--redis --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --pack stripe-payments--ai--stripe --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --pack backend-architecture-api--agents--wshobson --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --pack better-auth--skills--better-auth --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --pack django-backend--django-ai-plugins--vintasoftware --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --pack durable-workflows-temporal--agent-skills--temporalio --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --pack fastapi-official--fastapi--fastapi --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --pack go-backend--cc-skills-golang--samber --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --pack graphql-schema-server--skills--apollographql --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --pack mongodb-data-modeling--agent-skills--mongodb --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --pack mysql-best-practices--database-skills--planetscale --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --pack nestjs-official--agent-skills--nestjs --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --pack openapi-design-assessment--agent-skills--wso2 --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --pack postgres-best-practices--agent-skills--supabase --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --pack prisma-orm--skills--prisma --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --pack protobuf-grpc--claude-plugins--bufbuild --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --pack redis-caching-data--agent-skills--redis --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category BACKEND --pack stripe-payments--ai--stripe --project
 ```
 **Windows PowerShell**
 ```powershell
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --pack backend-architecture-api--agents--wshobson --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --pack better-auth--skills--better-auth --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --pack django-backend--django-ai-plugins--vintasoftware --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --pack durable-workflows-temporal--agent-skills--temporalio --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --pack fastapi-official--fastapi--fastapi --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --pack go-backend--cc-skills-golang--samber --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --pack graphql-schema-server--skills--apollographql --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --pack mongodb-data-modeling--agent-skills--mongodb --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --pack mysql-best-practices--database-skills--planetscale --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --pack nestjs-official--agent-skills--nestjs --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --pack openapi-design-assessment--agent-skills--wso2 --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --pack postgres-best-practices--agent-skills--supabase --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --pack prisma-orm--skills--prisma --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --pack protobuf-grpc--claude-plugins--bufbuild --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --pack redis-caching-data--agent-skills--redis --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --pack stripe-payments--ai--stripe --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --pack backend-architecture-api--agents--wshobson --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --pack better-auth--skills--better-auth --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --pack django-backend--django-ai-plugins--vintasoftware --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --pack durable-workflows-temporal--agent-skills--temporalio --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --pack fastapi-official--fastapi--fastapi --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --pack go-backend--cc-skills-golang--samber --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --pack graphql-schema-server--skills--apollographql --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --pack mongodb-data-modeling--agent-skills--mongodb --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --pack mysql-best-practices--database-skills--planetscale --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --pack nestjs-official--agent-skills--nestjs --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --pack openapi-design-assessment--agent-skills--wso2 --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --pack postgres-best-practices--agent-skills--supabase --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --pack prisma-orm--skills--prisma --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --pack protobuf-grpc--claude-plugins--bufbuild --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --pack redis-caching-data--agent-skills--redis --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category BACKEND --pack stripe-payments--ai--stripe --project
 ```
 
 </details>
@@ -388,11 +388,11 @@ For building AI agents and LLM features: MCP servers and apps, every major agent
 
 **macOS · Linux · Git Bash**
 ```bash
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AGENTS --preset core --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AGENTS --preset core --project
 ```
 **Windows PowerShell**
 ```powershell
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AGENTS --preset core --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AGENTS --preset core --project
 ```
 
 > [!NOTE]
@@ -421,39 +421,39 @@ $d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } el
 
 **macOS · Linux · Git Bash**
 ```bash
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AGENTS --pack agent-architecture--agent-skills-for-context-engineering--muratcankoylan --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AGENTS --pack agent-observability--skills--langfuse --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AGENTS --pack ai-sdk--ai--vercel --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AGENTS --pack claude-api--skills--anthropic --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AGENTS --pack crewai--skills--crewaiinc --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AGENTS --pack gemini-api--gemini-skills--google-gemini --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AGENTS --pack google-adk--agents-cli--google --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AGENTS --pack langchain-agents--langchain-skills--langchain-ai --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AGENTS --pack mastra--skills--mastra-ai --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AGENTS --pack mcp-servers--claude-plugins-official--anthropic --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AGENTS --pack microsoft-agent-framework--agent-framework--microsoft --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AGENTS --pack openai-agents-sdk--plugins--openai --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AGENTS --pack pydantic-ai--skills--pydantic --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AGENTS --pack rag-retrieval--agents--wshobson --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AGENTS --pack voice-agents--agent-skills--livekit --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AGENTS --pack agent-architecture--agent-skills-for-context-engineering--muratcankoylan --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AGENTS --pack agent-observability--skills--langfuse --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AGENTS --pack ai-sdk--ai--vercel --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AGENTS --pack claude-api--skills--anthropic --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AGENTS --pack crewai--skills--crewaiinc --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AGENTS --pack gemini-api--gemini-skills--google-gemini --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AGENTS --pack google-adk--agents-cli--google --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AGENTS --pack langchain-agents--langchain-skills--langchain-ai --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AGENTS --pack mastra--skills--mastra-ai --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AGENTS --pack mcp-servers--claude-plugins-official--anthropic --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AGENTS --pack microsoft-agent-framework--agent-framework--microsoft --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AGENTS --pack openai-agents-sdk--plugins--openai --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AGENTS --pack pydantic-ai--skills--pydantic --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AGENTS --pack rag-retrieval--agents--wshobson --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AGENTS --pack voice-agents--agent-skills--livekit --project
 ```
 **Windows PowerShell**
 ```powershell
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AGENTS --pack agent-architecture--agent-skills-for-context-engineering--muratcankoylan --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AGENTS --pack agent-observability--skills--langfuse --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AGENTS --pack ai-sdk--ai--vercel --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AGENTS --pack claude-api--skills--anthropic --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AGENTS --pack crewai--skills--crewaiinc --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AGENTS --pack gemini-api--gemini-skills--google-gemini --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AGENTS --pack google-adk--agents-cli--google --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AGENTS --pack langchain-agents--langchain-skills--langchain-ai --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AGENTS --pack mastra--skills--mastra-ai --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AGENTS --pack mcp-servers--claude-plugins-official--anthropic --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AGENTS --pack microsoft-agent-framework--agent-framework--microsoft --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AGENTS --pack openai-agents-sdk--plugins--openai --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AGENTS --pack pydantic-ai--skills--pydantic --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AGENTS --pack rag-retrieval--agents--wshobson --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AGENTS --pack voice-agents--agent-skills--livekit --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AGENTS --pack agent-architecture--agent-skills-for-context-engineering--muratcankoylan --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AGENTS --pack agent-observability--skills--langfuse --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AGENTS --pack ai-sdk--ai--vercel --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AGENTS --pack claude-api--skills--anthropic --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AGENTS --pack crewai--skills--crewaiinc --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AGENTS --pack gemini-api--gemini-skills--google-gemini --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AGENTS --pack google-adk--agents-cli--google --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AGENTS --pack langchain-agents--langchain-skills--langchain-ai --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AGENTS --pack mastra--skills--mastra-ai --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AGENTS --pack mcp-servers--claude-plugins-official--anthropic --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AGENTS --pack microsoft-agent-framework--agent-framework--microsoft --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AGENTS --pack openai-agents-sdk--plugins--openai --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AGENTS --pack pydantic-ai--skills--pydantic --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AGENTS --pack rag-retrieval--agents--wshobson --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AGENTS --pack voice-agents--agent-skills--livekit --project
 ```
 
 </details>
@@ -487,11 +487,11 @@ Makes the AI itself work better on every task: it plans before coding, gets chal
 
 **macOS · Linux · Git Bash**
 ```bash
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AI-OPTIMIZER --preset core --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AI-OPTIMIZER --preset core --project
 ```
 **Windows PowerShell**
 ```powershell
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AI-OPTIMIZER --preset core --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AI-OPTIMIZER --preset core --project
 ```
 
 <details>
@@ -510,25 +510,25 @@ $d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } el
 
 **macOS · Linux · Git Bash**
 ```bash
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AI-OPTIMIZER --pack claude-code-tuning--claude-plugins-official--anthropics --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AI-OPTIMIZER --pack context-engineering--agent-skills-for-context-engineering--muratcankoylan --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AI-OPTIMIZER --pack critical-review-context--agent-skills--addyosmani --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AI-OPTIMIZER --pack grilling-handoff--skills--mattpocock --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AI-OPTIMIZER --pack persistent-planning--planning-with-files--othmanadi --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AI-OPTIMIZER --pack skill-authoring--skills--anthropics --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AI-OPTIMIZER --pack token-saving--caveman--juliusbrussee --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AI-OPTIMIZER --pack workflows--superpowers--obra --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AI-OPTIMIZER --pack claude-code-tuning--claude-plugins-official--anthropics --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AI-OPTIMIZER --pack context-engineering--agent-skills-for-context-engineering--muratcankoylan --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AI-OPTIMIZER --pack critical-review-context--agent-skills--addyosmani --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AI-OPTIMIZER --pack grilling-handoff--skills--mattpocock --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AI-OPTIMIZER --pack persistent-planning--planning-with-files--othmanadi --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AI-OPTIMIZER --pack skill-authoring--skills--anthropics --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AI-OPTIMIZER --pack token-saving--caveman--juliusbrussee --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AI-OPTIMIZER --pack workflows--superpowers--obra --project
 ```
 **Windows PowerShell**
 ```powershell
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AI-OPTIMIZER --pack claude-code-tuning--claude-plugins-official--anthropics --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AI-OPTIMIZER --pack context-engineering--agent-skills-for-context-engineering--muratcankoylan --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AI-OPTIMIZER --pack critical-review-context--agent-skills--addyosmani --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AI-OPTIMIZER --pack grilling-handoff--skills--mattpocock --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AI-OPTIMIZER --pack persistent-planning--planning-with-files--othmanadi --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AI-OPTIMIZER --pack skill-authoring--skills--anthropics --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AI-OPTIMIZER --pack token-saving--caveman--juliusbrussee --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AI-OPTIMIZER --pack workflows--superpowers--obra --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AI-OPTIMIZER --pack claude-code-tuning--claude-plugins-official--anthropics --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AI-OPTIMIZER --pack context-engineering--agent-skills-for-context-engineering--muratcankoylan --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AI-OPTIMIZER --pack critical-review-context--agent-skills--addyosmani --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AI-OPTIMIZER --pack grilling-handoff--skills--mattpocock --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AI-OPTIMIZER --pack persistent-planning--planning-with-files--othmanadi --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AI-OPTIMIZER --pack skill-authoring--skills--anthropics --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AI-OPTIMIZER --pack token-saving--caveman--juliusbrussee --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AI-OPTIMIZER --pack workflows--superpowers--obra --project
 ```
 
 </details>
@@ -559,11 +559,11 @@ For automating work: from a screen recording to a script, Office documents, a re
 
 **macOS · Linux · Git Bash**
 ```bash
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --preset core --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --preset core --project
 ```
 **Windows PowerShell**
 ```powershell
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --preset core --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --preset core --project
 ```
 
 #### Add-on: `n8n` (15 skills, ~1.9k tokens)
@@ -572,11 +572,11 @@ The 15 official n8n skills: nodes, expressions, code nodes, AI agents, loops, er
 
 **macOS · Linux · Git Bash**
 ```bash
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --preset n8n --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --preset n8n --project
 ```
 **Windows PowerShell**
 ```powershell
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --preset n8n --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --preset n8n --project
 ```
 
 #### Add-on: `make` (4 skills, ~0.3k tokens)
@@ -585,11 +585,11 @@ Make.com scenarios: explore, build and operate.
 
 **macOS · Linux · Git Bash**
 ```bash
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --preset make --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --preset make --project
 ```
 **Windows PowerShell**
 ```powershell
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --preset make --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --preset make --project
 ```
 
 #### Add-on: `scraping` (9 skills, ~0.8k tokens)
@@ -598,11 +598,11 @@ Firecrawl (search, scrape, map, crawl, monitor) and Apify's scraper.
 
 **macOS · Linux · Git Bash**
 ```bash
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --preset scraping --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --preset scraping --project
 ```
 **Windows PowerShell**
 ```powershell
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --preset scraping --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --preset scraping --project
 ```
 
 #### Add-on: `google-workspace` (15 skills, ~0.8k tokens)
@@ -611,11 +611,11 @@ Gmail, Drive, Calendar, Sheets and Docs through Google's official `gws` CLI.
 
 **macOS · Linux · Git Bash**
 ```bash
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --preset google-workspace --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --preset google-workspace --project
 ```
 **Windows PowerShell**
 ```powershell
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --preset google-workspace --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --preset google-workspace --project
 ```
 
 #### Add-on: `notion` (1 skill, ~0.1k tokens)
@@ -624,11 +624,11 @@ Notion's official CLI skill.
 
 **macOS · Linux · Git Bash**
 ```bash
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --preset notion --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --preset notion --project
 ```
 **Windows PowerShell**
 ```powershell
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --preset notion --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --preset notion --project
 ```
 
 <details>
@@ -652,35 +652,35 @@ $d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } el
 
 **macOS · Linux · Git Bash**
 ```bash
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --pack browser-automation--browser-use--browser-use --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --pack durable-functions-inngest--inngest-skills--inngest --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --pack durable-tasks-trigger-dev--trigger.dev--triggerdotdev --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --pack google-workspace--cli--googleworkspace --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --pack notion-api--skills--makenotion --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --pack office-documents--skills--anthropics --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --pack platform-scrapers--agent-skills--apify --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --pack scenarios-make--make-skills--integromat --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --pack scripting-automation--awesome-copilot--github --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --pack web-scraping--cli--firecrawl --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --pack workflows-n8n--skills--n8n-io --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --pack workflows-n8n-mcp--n8n-skills--czlonkowski --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --pack workflows-zapier--agent-skills--zapier --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --pack browser-automation--browser-use--browser-use --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --pack durable-functions-inngest--inngest-skills--inngest --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --pack durable-tasks-trigger-dev--trigger.dev--triggerdotdev --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --pack google-workspace--cli--googleworkspace --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --pack notion-api--skills--makenotion --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --pack office-documents--skills--anthropics --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --pack platform-scrapers--agent-skills--apify --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --pack scenarios-make--make-skills--integromat --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --pack scripting-automation--awesome-copilot--github --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --pack web-scraping--cli--firecrawl --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --pack workflows-n8n--skills--n8n-io --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --pack workflows-n8n-mcp--n8n-skills--czlonkowski --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category AUTOMATION --pack workflows-zapier--agent-skills--zapier --project
 ```
 **Windows PowerShell**
 ```powershell
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --pack browser-automation--browser-use--browser-use --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --pack durable-functions-inngest--inngest-skills--inngest --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --pack durable-tasks-trigger-dev--trigger.dev--triggerdotdev --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --pack google-workspace--cli--googleworkspace --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --pack notion-api--skills--makenotion --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --pack office-documents--skills--anthropics --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --pack platform-scrapers--agent-skills--apify --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --pack scenarios-make--make-skills--integromat --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --pack scripting-automation--awesome-copilot--github --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --pack web-scraping--cli--firecrawl --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --pack workflows-n8n--skills--n8n-io --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --pack workflows-n8n-mcp--n8n-skills--czlonkowski --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --pack workflows-zapier--agent-skills--zapier --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --pack browser-automation--browser-use--browser-use --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --pack durable-functions-inngest--inngest-skills--inngest --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --pack durable-tasks-trigger-dev--trigger.dev--triggerdotdev --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --pack google-workspace--cli--googleworkspace --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --pack notion-api--skills--makenotion --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --pack office-documents--skills--anthropics --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --pack platform-scrapers--agent-skills--apify --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --pack scenarios-make--make-skills--integromat --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --pack scripting-automation--awesome-copilot--github --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --pack web-scraping--cli--firecrawl --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --pack workflows-n8n--skills--n8n-io --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --pack workflows-n8n-mcp--n8n-skills--czlonkowski --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category AUTOMATION --pack workflows-zapier--agent-skills--zapier --project
 ```
 
 </details>
@@ -715,11 +715,11 @@ For keeping code and pipelines safe: scanners, security review, secure-coding gu
 
 **macOS · Linux · Git Bash**
 ```bash
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category SECURITY --preset core --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category SECURITY --preset core --project
 ```
 **Windows PowerShell**
 ```powershell
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category SECURITY --preset core --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category SECURITY --preset core --project
 ```
 
 #### Add-on: `fuzzing` (6 skills, ~0.8k tokens)
@@ -728,11 +728,11 @@ Writing fuzz harnesses: libFuzzer, Atheris, cargo-fuzz, Wycheproof test vectors,
 
 **macOS · Linux · Git Bash**
 ```bash
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category SECURITY --preset fuzzing --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category SECURITY --preset fuzzing --project
 ```
 **Windows PowerShell**
 ```powershell
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category SECURITY --preset fuzzing --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category SECURITY --preset fuzzing --project
 ```
 
 #### Add-on: `smart-contracts` (3 skills, ~0.4k tokens)
@@ -741,11 +741,11 @@ Smart-contract audits: secure workflow, token integration and entry-point analys
 
 **macOS · Linux · Git Bash**
 ```bash
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category SECURITY --preset smart-contracts --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category SECURITY --preset smart-contracts --project
 ```
 **Windows PowerShell**
 ```powershell
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category SECURITY --preset smart-contracts --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category SECURITY --preset smart-contracts --project
 ```
 
 > [!NOTE]
@@ -771,31 +771,31 @@ $d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } el
 
 **macOS · Linux · Git Bash**
 ```bash
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category SECURITY --pack code-audit--skills--trailofbits --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category SECURITY --pack code-security-rules--skills--semgrep --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category SECURITY --pack dependency-security--skills--socketdev --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category SECURITY --pack fuzzing--skills--trailofbits --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category SECURITY --pack github-security-config--awesome-copilot--github --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category SECURITY --pack owasp-review--claude-code-owasp--agamm --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category SECURITY --pack secure-coding-guardrails--project-codeguard--cosai-oasis --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category SECURITY --pack security-review--skills--getsentry --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category SECURITY --pack smart-contract-audit--skills--trailofbits --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category SECURITY --pack snyk-remediation--studio-recipes--snyk --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category SECURITY --pack threat-model-best-practices--skills--openai --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category SECURITY --pack code-audit--skills--trailofbits --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category SECURITY --pack code-security-rules--skills--semgrep --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category SECURITY --pack dependency-security--skills--socketdev --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category SECURITY --pack fuzzing--skills--trailofbits --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category SECURITY --pack github-security-config--awesome-copilot--github --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category SECURITY --pack owasp-review--claude-code-owasp--agamm --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category SECURITY --pack secure-coding-guardrails--project-codeguard--cosai-oasis --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category SECURITY --pack security-review--skills--getsentry --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category SECURITY --pack smart-contract-audit--skills--trailofbits --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category SECURITY --pack snyk-remediation--studio-recipes--snyk --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category SECURITY --pack threat-model-best-practices--skills--openai --project
 ```
 **Windows PowerShell**
 ```powershell
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category SECURITY --pack code-audit--skills--trailofbits --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category SECURITY --pack code-security-rules--skills--semgrep --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category SECURITY --pack dependency-security--skills--socketdev --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category SECURITY --pack fuzzing--skills--trailofbits --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category SECURITY --pack github-security-config--awesome-copilot--github --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category SECURITY --pack owasp-review--claude-code-owasp--agamm --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category SECURITY --pack secure-coding-guardrails--project-codeguard--cosai-oasis --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category SECURITY --pack security-review--skills--getsentry --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category SECURITY --pack smart-contract-audit--skills--trailofbits --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category SECURITY --pack snyk-remediation--studio-recipes--snyk --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category SECURITY --pack threat-model-best-practices--skills--openai --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category SECURITY --pack code-audit--skills--trailofbits --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category SECURITY --pack code-security-rules--skills--semgrep --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category SECURITY --pack dependency-security--skills--socketdev --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category SECURITY --pack fuzzing--skills--trailofbits --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category SECURITY --pack github-security-config--awesome-copilot--github --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category SECURITY --pack owasp-review--claude-code-owasp--agamm --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category SECURITY --pack secure-coding-guardrails--project-codeguard--cosai-oasis --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category SECURITY --pack security-review--skills--getsentry --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category SECURITY --pack smart-contract-audit--skills--trailofbits --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category SECURITY --pack snyk-remediation--studio-recipes--snyk --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category SECURITY --pack threat-model-best-practices--skills--openai --project
 ```
 
 `security-scan--claude-plugins-official--anthropics` is install-from-vendor only: `Install inside Claude Code (license: internal use with Anthropic products only, not re-hostable):`
@@ -829,11 +829,11 @@ The engineering discipline between "it works on my machine" and "it runs in prod
 
 **macOS · Linux · Git Bash**
 ```bash
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --preset core --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --preset core --project
 ```
 **Windows PowerShell**
 ```powershell
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --preset core --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --preset core --project
 ```
 
 #### Add-on: `infra` (14 skills, ~1.6k tokens)
@@ -842,11 +842,11 @@ Docker, Kubernetes and Terraform (HashiCorp), CI speed, incident runbooks and po
 
 **macOS · Linux · Git Bash**
 ```bash
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --preset infra --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --preset infra --project
 ```
 **Windows PowerShell**
 ```powershell
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --preset infra --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --preset infra --project
 ```
 
 #### Add-on: `observability` (18 skills, ~2.5k tokens)
@@ -855,11 +855,11 @@ OpenTelemetry for JS, Python, Go, Java, .NET and Ruby plus the Collector, Sentry
 
 **macOS · Linux · Git Bash**
 ```bash
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --preset observability --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --preset observability --project
 ```
 **Windows PowerShell**
 ```powershell
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --preset observability --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --preset observability --project
 ```
 
 <details>
@@ -884,37 +884,37 @@ $d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } el
 
 **macOS · Linux · Git Bash**
 ```bash
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --pack ci-release-incident--awesome-copilot--github --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --pack datadog-observability--agent-skills--datadog-labs --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --pack deploy-cloudflare--skills--cloudflare --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --pack deploy-netlify--context-and-tools--netlify --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --pack deploy-vercel--agent-skills--vercel-labs --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --pack docker-containers--skills--docker --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --pack engineering-discipline--superpowers--obra --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --pack error-tracking--plugin-claude--getsentry --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --pack kubernetes--kubernetes-skill--lukasniessen --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --pack observability-load-testing--skills--grafana --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --pack opentelemetry--opentelemetry-agent-skills--ollygarden --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --pack production-engineering--agent-skills--addyosmani --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --pack sre-reliability--agents--wshobson --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --pack terraform-iac--agent-skills--hashicorp --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --pack ci-release-incident--awesome-copilot--github --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --pack datadog-observability--agent-skills--datadog-labs --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --pack deploy-cloudflare--skills--cloudflare --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --pack deploy-netlify--context-and-tools--netlify --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --pack deploy-vercel--agent-skills--vercel-labs --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --pack docker-containers--skills--docker --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --pack engineering-discipline--superpowers--obra --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --pack error-tracking--plugin-claude--getsentry --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --pack kubernetes--kubernetes-skill--lukasniessen --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --pack observability-load-testing--skills--grafana --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --pack opentelemetry--opentelemetry-agent-skills--ollygarden --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --pack production-engineering--agent-skills--addyosmani --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --pack sre-reliability--agents--wshobson --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category PRODUCTION-LEVEL --pack terraform-iac--agent-skills--hashicorp --project
 ```
 **Windows PowerShell**
 ```powershell
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --pack ci-release-incident--awesome-copilot--github --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --pack datadog-observability--agent-skills--datadog-labs --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --pack deploy-cloudflare--skills--cloudflare --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --pack deploy-netlify--context-and-tools--netlify --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --pack deploy-vercel--agent-skills--vercel-labs --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --pack docker-containers--skills--docker --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --pack engineering-discipline--superpowers--obra --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --pack error-tracking--plugin-claude--getsentry --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --pack kubernetes--kubernetes-skill--lukasniessen --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --pack observability-load-testing--skills--grafana --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --pack opentelemetry--opentelemetry-agent-skills--ollygarden --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --pack production-engineering--agent-skills--addyosmani --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --pack sre-reliability--agents--wshobson --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --pack terraform-iac--agent-skills--hashicorp --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --pack ci-release-incident--awesome-copilot--github --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --pack datadog-observability--agent-skills--datadog-labs --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --pack deploy-cloudflare--skills--cloudflare --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --pack deploy-netlify--context-and-tools--netlify --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --pack deploy-vercel--agent-skills--vercel-labs --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --pack docker-containers--skills--docker --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --pack engineering-discipline--superpowers--obra --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --pack error-tracking--plugin-claude--getsentry --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --pack kubernetes--kubernetes-skill--lukasniessen --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --pack observability-load-testing--skills--grafana --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --pack opentelemetry--opentelemetry-agent-skills--ollygarden --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --pack production-engineering--agent-skills--addyosmani --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --pack sre-reliability--agents--wshobson --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category PRODUCTION-LEVEL --pack terraform-iac--agent-skills--hashicorp --project
 ```
 
 </details>
@@ -949,11 +949,11 @@ For machine learning and deep learning: research papers, explore data, structure
 
 **macOS · Linux · Git Bash**
 ```bash
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category ML-DL --preset core --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category ML-DL --preset core --project
 ```
 **Windows PowerShell**
 ```powershell
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category ML-DL --preset core --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category ML-DL --preset core --project
 ```
 
 <details>
@@ -972,25 +972,25 @@ $d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } el
 
 **macOS · Linux · Git Bash**
 ```bash
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category ML-DL --pack ai-research-engineering--ai-research-skills--orchestra-research --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category ML-DL --pack experiment-tracking--skills--wandb --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category ML-DL --pack gpu-accelerated-ml--skills--nvidia --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category ML-DL --pack hyperparameter-tuning--optim-agent--optim-agent --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category ML-DL --pack kaggle-competitions--nvidia-kaggle--nvidia --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category ML-DL --pack ml-data-science-research--scientific-agent-skills--k-dense-ai --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category ML-DL --pack ml-training-hub--skills--huggingface --project
-d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category ML-DL --pack training-reliability--custom--this-collection --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category ML-DL --pack ai-research-engineering--ai-research-skills--orchestra-research --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category ML-DL --pack experiment-tracking--skills--wandb --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category ML-DL --pack gpu-accelerated-ml--skills--nvidia --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category ML-DL --pack hyperparameter-tuning--optim-agent--optim-agent --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category ML-DL --pack kaggle-competitions--nvidia-kaggle--nvidia --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category ML-DL --pack ml-data-science-research--scientific-agent-skills--k-dense-ai --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category ML-DL --pack ml-training-hub--skills--huggingface --project
+d=~/.claude-skills-collection; git -C "$d" pull -q 2>/dev/null || git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection "$d"; sh "$d/install.sh" --category ML-DL --pack training-reliability--custom--this-collection --project
 ```
 **Windows PowerShell**
 ```powershell
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category ML-DL --pack ai-research-engineering--ai-research-skills--orchestra-research --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category ML-DL --pack experiment-tracking--skills--wandb --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category ML-DL --pack gpu-accelerated-ml--skills--nvidia --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category ML-DL --pack hyperparameter-tuning--optim-agent--optim-agent --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category ML-DL --pack kaggle-competitions--nvidia-kaggle--nvidia --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category ML-DL --pack ml-data-science-research--scientific-agent-skills--k-dense-ai --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category ML-DL --pack ml-training-hub--skills--huggingface --project
-$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category ML-DL --pack training-reliability--custom--this-collection --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category ML-DL --pack ai-research-engineering--ai-research-skills--orchestra-research --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category ML-DL --pack experiment-tracking--skills--wandb --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category ML-DL --pack gpu-accelerated-ml--skills--nvidia --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category ML-DL --pack hyperparameter-tuning--optim-agent--optim-agent --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category ML-DL --pack kaggle-competitions--nvidia-kaggle--nvidia --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category ML-DL --pack ml-data-science-research--scientific-agent-skills--k-dense-ai --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category ML-DL --pack ml-training-hub--skills--huggingface --project
+$d="$HOME\.claude-skills-collection"; if (Test-Path $d) { git -C $d pull -q } else { git clone -q --depth 1 -c core.longpaths=true https://github.com/daniyal3029/claude-skills-collection $d }; & "$d\install.cmd" --category ML-DL --pack training-reliability--custom--this-collection --project
 ```
 
 </details>
